@@ -7,7 +7,7 @@ lxml
 packaging
 psutil
 pyqt6==6.12.1
-pyqt6-qt6==6.12.0
+pyqt6-qt6==6.12.1
 pyqt6-webengine==6.140.1
 pyqt6-webengine-qt6==6.140.0
 pysocks
