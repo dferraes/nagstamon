@@ -1,5 +1,5 @@
 # switch to quay.io because fedora:43 on dockerhub is actually fedora:44 (!?!)
-FROM quay.io/fedora/fedora:45
+FROM quay.io/fedora/fedora:46
 LABEL maintainer=henri@nagstamon.de
 
 # Because it happened that fedora:42 image actually was a fedora:43 image but stayed so

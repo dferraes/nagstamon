@@ -1,4 +1,4 @@
-FROM rockylinux:9
+FROM rockylinux:10
 LABEL maintainer=henri@nagstamon.de
 
 RUN dnf -y upgrade

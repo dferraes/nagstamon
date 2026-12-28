@@ -1,4 +1,4 @@
-FROM fedora:42
+FROM fedora:46
 LABEL maintainer=henri@nagstamon.de
 
 ARG VERSION=0.0.0
